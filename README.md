@@ -12,12 +12,11 @@ Atuo na interseção entre **desenvolvimento de software**, **inteligência arti
 
 | Repositório | Linguagem | Descrição |
 | :--- | :--- | :--- |
-| **[amf](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira%2Famf)** · *([releases](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira%2Famf-releases))* | TypeScript | Aplicação AMF e repositório de versões/releases |
 | **[IAN](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira%2FIAN)** | PHP | Material do Curso de Inteligência Artificial para Negócios |
 | **[LP](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira%2FLP)** | JavaScript | Material e exemplos do Curso de Linguagens de Programação |
 | **[iasdocente](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira%2Fiasdocente)** | HTML | Recursos web voltados à Inteligência Artificial na prática docente |
 | **[estoque](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira%2Festoque)** | — | Projeto voltado ao controle de estoque |
-| **[sb1-8ay41t](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira%2Fsb1-8ay41t)** | TypeScript | Protótipo web criado com StackBlitz |
+
 
 > **Dica de navegação:** você também pode explorar todos os repositórios públicos na aba [Repositories](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira%3Ftab%3Drepositories).
 
