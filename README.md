@@ -48,6 +48,5 @@ Plataforma web de gestão empresarial e inteligência fiscal desenvolvida para a
 ## Contato
 
 - **GitHub:** [github.com/rildooliveira](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira)
-- **LinkedIn:** [linkedin.com/in/SEU-USUARIO](https://www.google.com/search?q=https%3A%2F%2Flinkedin.com%2Fin%2FSEU-USUARIO)
-- **E-mail:** [seu-email@dominio.com]
-- **Site / Portfólio:** [https://seu-dominio.com.br]
+- **E-mail:** [rildexter@gmail.com]
+
