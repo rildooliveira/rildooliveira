@@ -4,9 +4,9 @@
 
 Atuo na interseção entre **desenvolvimento de software**, **inteligência artificial aplicada**, **redes de computadores**, **educação tecnológica** e **propriedade intelectual**. Sou professor de Informática e Ensino Médio pelo **Canal Educação**, professor orientador no curso de Sistemas para Internet (**UAPI/UESPI**) e criador da plataforma **Lúcleo**.
 
-[Currículo Lattes](https://www.google.com/search?q=http%3A%2F%2Flattes.cnpq.br%2F4245519439152949)
-[ORCID](https://www.google.com/search?q=https%3A%2F%2Forcid.org%2F0009-0006-6448-9935)
-[GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira)
+| **[Currículo Lattes](https://www.google.com/search?q=http%3A%2F%2Flattes.cnpq.br%2F4245519439152949)
+| **[ORCID](https://www.google.com/search?q=https%3A%2F%2Forcid.org%2F0009-0006-6448-9935)
+| **[GitHub](https://www.google.com/search?q=https%3A%2F%2Fgithub.com%2Frildooliveira)
 
 ## Repositórios Públicos em Destaque
 
